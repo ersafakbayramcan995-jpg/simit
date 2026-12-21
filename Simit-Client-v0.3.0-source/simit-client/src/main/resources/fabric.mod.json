@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "simitclient",
+  "version": "${version}",
+  "name": "Simit Client",
+  "description": "A dark-purple Fabric HUD and utility client for Minecraft 1.21.11.",
+  "authors": ["Simit Client Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.simitclient.SimitClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
